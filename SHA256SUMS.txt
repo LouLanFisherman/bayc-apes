@@ -1,0 +1,8 @@
+# bayc-10000-512px-jpg.zip 分卷校验
+# cat bayc-10000-512px-jpg.zip.part* > bayc.zip
+
+b60257a036c783d46c9cc50d31e3a35586f4ec7e3ebfe9e454b7746876eea627  apes_jpg.zip
+
+e70ff46732b6ba6c60ecad05130798637355f6ee6cda597686b0938665cf1397  apespart_0
+31217367194b5a0ba1281726ee821605609eae0d95a1d8e869cc3dfcb4cf5ec1  apespart_1
+613b13cddcbcb9ea6026df4155db4fe93aa731afecb47bcb3ed9aa20d1055659  apespart_2
